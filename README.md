@@ -58,3 +58,5 @@ hf upload-large-folder uzaymacar/math_rollouts --repo-type=dataset math_rollouts
 
 But it turns out this is not `dataset` compatible. The `misc-scripts/push_hf_dataset.py` takes care of this instead, creating a `dataset`-compatible data repository on HuggingFace.
 
+
+<!-- Auto-update: 2025-10-09T21:49:07.978392 -->
